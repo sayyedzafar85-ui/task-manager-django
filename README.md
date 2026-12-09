@@ -17,14 +17,17 @@ The README is the same in all three repos.
 Login details:
 
 ```
-Admin   admin@taskmanager.test / Admin@12345
-User    john@taskmanager.test  / User@12345
-User    sara@taskmanager.test  / User@12345
+Admin   admin@taskmanager.test  / Admin@12345
+Admin   daniel@taskmanager.test / Admin@12345
+User    john@taskmanager.test   / User@12345
+User    sara@taskmanager.test   / User@12345
 ```
 
-The login page also has Admin / User buttons that fill these in.
+The other seeded users (ahmed, emily, luca and priya, all @taskmanager.test) use `User@12345` as well. The login page also has Admin / User buttons that fill in the admin and John.
 
-Quickest way to see the overdue flow: log in as admin and open "Website Redesign". One of its tasks was already past the due date when I seeded the data, so it shows as Overdue and the admin gets a Close button. Log in as John and the same task is locked. Creating a task with a past due date also works if you want to try it yourself.
+There's enough data to click around: 8 people (2 admins, 6 users), 6 projects and 31 tasks in every status, including two that an admin already closed. Due dates are relative to the day I seeded, so four open tasks were already late and show up as Overdue.
+
+Quickest way to see the overdue flow: log in as admin and open "Website Redesign". One of its tasks is past the due date, so it shows as Overdue and the admin gets a Close button. Log in as John and the same task is locked. Creating a task with a past due date also works if you want to try it yourself.
 
 ## How it's split
 
