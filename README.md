@@ -11,8 +11,8 @@ The README is the same in all three repos.
 ## Live demo
 
 - App: https://task-manager-react-blue-nine.vercel.app
-- Laravel API: https://task-manager-laravel-five.vercel.app/api (health check at `/up`)
-- Django API: https://task-manager-django-jet.vercel.app/api (health check at `/api/health`)
+- Laravel API: https://task-manager-laravel-five.vercel.app/api (lists the endpoints, health check at `/up`)
+- Django API: https://task-manager-django-jet.vercel.app/api (lists the endpoints, health check at `/api/health`)
 
 Login details:
 
@@ -163,8 +163,8 @@ If you don't want to set up MySQL, SQLite works too: `DB_CONNECTION=sqlite` in L
 ## Tests
 
 ```bash
-php artisan test              # Laravel, 39 tests
-python manage.py test         # Django, 25 tests
+php artisan test              # Laravel, 42 tests
+python manage.py test         # Django, 26 tests
 npm run lint                  # React
 ```
 

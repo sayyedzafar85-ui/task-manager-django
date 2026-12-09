@@ -3,6 +3,7 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
+    path("", views.ApiInfoView.as_view()),
     path("health", views.HealthView.as_view()),
     path("overdue/sync", views.SyncOverdueView.as_view()),
     path("cron/mark-overdue", views.CronMarkOverdueView.as_view()),

@@ -1,6 +1,10 @@
 from django.urls import include, path
 
+from tasks.views import ApiInfoView
+
 urlpatterns = [
+    path("", ApiInfoView.as_view()),
+    path("api", ApiInfoView.as_view()),
     path("api/", include("tasks.urls")),
 ]
 

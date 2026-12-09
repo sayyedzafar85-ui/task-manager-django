@@ -11,6 +11,30 @@ from .serializers import CloseOverdueSerializer, StatusUpdateSerializer, TaskSer
 from .services import OverdueService, TaskStatusService
 
 
+class ApiInfoView(APIView):
+    """What you see when you open / or /api in a browser."""
+
+    authentication_classes = []
+    permission_classes = [AllowAny]
+    throttle_classes = []
+
+    def get(self, request):
+        return success(
+            {
+                "name": "Task Manager - task status service",
+                "health": request.build_absolute_uri("/api/health"),
+                "docs": "https://github.com/sayyedzafar85-ui/task-manager-django#readme",
+                "endpoints": [
+                    "POST /api/overdue/sync",
+                    "PATCH /api/tasks/{id}/status",
+                    "GET /api/tasks/overdue (admin)",
+                    "POST /api/tasks/{id}/close (admin)",
+                    "POST /api/tasks/close-overdue (admin)",
+                ],
+            }
+        )
+
+
 class HealthView(APIView):
     authentication_classes = []
     permission_classes = [AllowAny]

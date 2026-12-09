@@ -51,6 +51,12 @@ class AuthenticationTests(ApiTestCase):
     def test_health_is_public(self):
         self.assertEqual(APIClient().get("/api/health").status_code, 200)
 
+    def test_api_root_is_public(self):
+        for url in ("/", "/api", "/api/"):
+            response = APIClient().get(url)
+            self.assertEqual(response.status_code, 200, url)
+            self.assertIn("endpoints", response.json()["data"])
+
 
 class StatusChangeTests(ApiTestCase):
     def test_assignee_moves_task_forward(self):
