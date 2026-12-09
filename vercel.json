@@ -1,0 +1,6 @@
+{
+  "regions": ["sin1"],
+  "builds": [{ "src": "config/wsgi.py", "use": "@vercel/python" }],
+  "routes": [{ "src": "/(.*)", "dest": "config/wsgi.py" }],
+  "crons": [{ "path": "/api/cron/mark-overdue", "schedule": "5 0 * * *" }]
+}
